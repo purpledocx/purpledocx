@@ -4,7 +4,7 @@ Backend-focused: **Python + FastAPI + PostgreSQL**, **React** on the frontend.
 Slowly moving toward DevOps — Docker, CI/CD, Linux, self-hosting.
 
 - 🧰 Building side projects to learn things properly
-- 🗣️ English · Nederlands (B2) · Українська · Русский
+- 🗣️ English · Nederlands · Ukrainian · Russian
 
 #### Stack
 
